@@ -1,13 +1,13 @@
-:root{
-    --background-body: #202020;
-    --background-header: #303030;
-    --color-base: #202020;
-    --color-primary: #ffc400;
-    --color-hover: #404040;
-    --color-hover-strong: #505050;
-    --color-contrast: #bebebe;
-    --color-success: #004203;
-    --button-dark: #0a0a0a;
+::root {
+    --background-body: #1e1e1e;
+    --background-header: #2b2b2b;
+    --color-base: #1e1e1e;
+    --color-primary: #d4d4d4;
+    --color-hover: #383838;
+    --color-hover-strong: #4a4a4a;
+    --color-contrast: #e0e0e0;
+    --color-success: #454545;
+    --button-dark: #121212;
     --notification--error: #F5431F;
     --notification--success: #38a019;
     --notification--special: #99861b;
