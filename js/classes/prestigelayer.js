@@ -549,7 +549,7 @@ class PrestigeLayer
         return this.resource.gte(this.getPrestigeLimit());
     }
 
-    getPrestigeAmount()
+    getPrestigeAmount(1e25)
     {
         const lim = new Decimal(this.getPrestigeLimit());
         if(this.resource.lt(lim))
