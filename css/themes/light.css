@@ -1,14 +1,15 @@
 :root {
-    --background-body: #644d00;
-    --background-header: #c99a00;
-    --color-base: #ffc400;
-    --color-primary: #fff;
-    --color-hover: #ffd23e;
-    --color-hover-strong: #ffdf77;
-    --color-contrast: #fff;
-    --color-success: #00c109;
-    --button-dark: #483900;
-    --notification--error: #ff5e00;
-    --notification--success: #60ff30;
-    --notification--special: #ffd900;
+    --background-body: #dcdcdc;
+    --background-header: #c8c8c8;
+    --color-base: #dcdcdc;
+    --color-primary: #2b2b2b;
+    --color-hover: #b8b8b8;
+    --color-hover-strong: #a3a3a3;
+    --color-contrast: #1a1a1a;
+    --color-success: #9e9e9e;
+    --button-dark: #b0b0b0;
+    --notification--error: #F5431F;
+    --notification--success: #38a019;
+    --notification--special: #99861b;
+    --box-shadow: none;
 }
